@@ -1,0 +1,1 @@
+![Youjay Logo](https://raw.githubusercontent.com/carlominucci/youjay/master/logo.png)
